@@ -151,7 +151,7 @@ An endless, procedurally generated world to **drive, sail and fly** through. The
 | **Dec&nbsp;2** | **[Endless Drive](https://github.com/hhaider3/project-magellan)** <sub>12 changes since Nov 18</sub><br>Scenery and roadside models · The plane flies in real air · Review fixes · The Light Cycle's exhaust blades turn in flight · GitHub's checks finish in minutes |
 | **Nov&nbsp;20** | **[Kerbal-ish Space Program](https://github.com/hhaider3/ksp)** <sub>1 change on Nov 20</sub><br>Kerbal-ish Space Program |
 | **Nov&nbsp;19** | **[macmpv](https://github.com/hhaider3/macmpv)** [v2.0](https://github.com/hhaider3/macmpv/releases/tag/v2.0) <sub>5 changes on Nov 19</sub><br>Subtitle files stay with their video · One download · Require macOS 27 from 2.0 |
-| **Nov&nbsp;5** | **[TsukiRE-SwitchtoMac](https://github.com/hhaider3/TsukiRE-SwitchtoMac)** <sub>15 changes since Nov 2</sub><br>Feature(Install) · Feat(Menu) · Refactor · Native macOS (Apple silicon) support |
+| **Nov&nbsp;5** | **[TsukiRE-SwitchtoMac](https://github.com/hhaider3/TsukiRE-SwitchtoMac)** <sub>6 changes since Nov 4</sub><br>Feat(Decoder) · Native macOS (Apple silicon) support |
 <!-- RECENT:END -->
 
 <sub>Updated daily. Each row lists the main themes of a project's last two weeks of work, picked from its commits and release notes.</sub>
